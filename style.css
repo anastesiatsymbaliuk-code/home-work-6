@@ -1,0 +1,206 @@
+.styled_table {
+  table-layout: fixed;
+  box-sizing: border-box;
+  width: 760px;
+  height: 750.69px;
+  border-collapse: collapse; 
+  border: 7px solid black;
+}
+
+#box_1 {
+    box-sizing: border-box;
+    border-bottom: 12px solid black;
+    border-top: none;
+    border-right: 12px solid black;
+    border-left: none;
+    width: 201px;
+    height: 91px;
+}
+
+#box_2 {
+    box-sizing: border-box;
+    border-bottom: 12px solid black;
+    border-top: none;
+    border-right: 12px solid black;
+    border-left: none;
+    width: 301px;
+    height: 92px;
+}
+
+#box_3 {
+    box-sizing: border-box;
+    background-color: rgb(255, 223, 41);
+    border-bottom: 12px solid black;
+    border-top: none;
+    border-right: 12px solid black;
+    border-left: none;
+    width: 203px;
+    height: 92px;
+}
+
+#box_4 {
+    box-sizing: border-box;
+    border-bottom: 12px solid black;
+    border-top: none;
+    border-right: none;
+    border-left: 12px solid black;
+    width: 49px;
+    height: 280px;
+}
+
+#box_5 {
+    box-sizing: border-box;
+    border-bottom: 12px solid black;
+    border-right: 12px solid black;
+    border-left: none;
+    width: 101px;
+    height: 186px;
+    }
+
+#box_6 {
+    box-sizing: border-box;
+    background-color: rgb(252, 36, 36);
+    border-bottom: 12px solid black;
+    border-right: 12px solid black;
+    width: 404px;
+    height: 372px;
+    }
+
+#box_7 {
+    box-sizing: border-box;
+    background-color: rgb(255, 223, 41);
+    border-bottom: 12px solid black;
+    border-right: 12px solid black;
+    border-left: 12px solid black;
+    width: 204px;
+    height: 182px; 
+    }
+
+#box_8 {
+    box-sizing: border-box;
+    border-bottom: 12px solid black;
+    border-right: 12px solid black;
+    border-left: none;
+    width: 101px;
+    height: 280px;
+    }
+
+#box_9 {
+    box-sizing: border-box;
+    border-bottom: 12px solid black;
+    border-right: 8px solid black;
+    border-left: 12px solid black;
+    width: 102px;
+    height: 186px;
+}
+
+#box_10 {
+    box-sizing: border-box;
+    border-bottom: 12px solid black;
+    border-right: 12px solid black;
+    border-left: 8px solid black;
+    width: 102px;
+    height: 186px;
+}
+
+#box_11 {
+    box-sizing: border-box;
+    background-color: rgb(10, 8, 8);
+    border-bottom: 12px solid black;
+    border-right: 12px solid black;
+    border-left: 12px solid black;
+    border-top: 12px solid black;
+    width: 202px;
+    height: 186px;
+}
+
+#box_12 {
+    box-sizing: border-box;
+    border-bottom: 8px solid black;
+    border-right: 12px solid black;
+    border-left: 12px solid black;
+    border-top: 8px solid black;
+    width: 202px;
+    height: 92px;
+}
+
+#box_13 {
+    box-sizing: border-box;
+    border-bottom: 12px solid black;
+    border-right: 12px solid black;
+    border-left: 12px solid black;
+    border-top: 12px solid black;
+    width: 204px;
+    height: 92px;
+}
+
+#box_14 {
+    box-sizing: border-box;
+    background-color: rgb(255, 223, 41);
+    border-bottom: none;
+    border-right: 12px solid black;
+    border-left: none;
+    width: 101px;
+    height: 186px; 
+}
+
+#box_15 {
+    box-sizing: border-box;
+    border-bottom: 8px solid black;
+    border-right: 12px solid black;
+    width: 202px;
+    height: 92px;
+}
+
+#box_16 {
+    box-sizing: border-box;
+    background-color: rgb(26, 26, 209);
+    border-bottom: 12px solid black;
+    border-right: 12px solid black;
+    border-left: 8px solid black;
+    border-top: 12px solid black;
+    width: 204px;
+    height: 140px; 
+}
+
+#box_17 {
+    box-sizing: border-box;
+    background-color: rgb(252, 36, 36);
+    border-bottom: none;
+    border-right: none;
+    border-left: 8px solid black;
+    border-top: 12px solid black;
+    width: 50px;
+    height: 186px; 
+}
+
+#box_18 {
+    box-sizing: border-box;
+    border-bottom: none;
+    border-right: 8px solid black;
+    border-left: 12px solid black;
+    border-top: 8px solid black;
+    width: 202px;
+    height: 92px; 
+}
+
+#box_19 {
+    box-sizing: border-box;
+    background-color: rgb(10, 8, 8);
+    border-bottom: 12px solid black;
+    border-right: 12px solid black;
+    border-left: 8px solid black;
+    border-top: 8px solid black;
+    width: 202px;
+    height: 45px; 
+}
+
+#box_20 {
+    box-sizing: border-box;
+    border-bottom: none;
+    border-right: 12px solid black;
+    border-left: 8px solid black;
+    border-top: none;
+    width: 404px;
+    height: 45px; 
+}
